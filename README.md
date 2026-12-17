@@ -852,7 +852,7 @@ python scripts/build_decky_store.py releases.json out/store
 | TrainerDeck | Utilities | [chen-coco/trainerdeck](https://github.com/chen-coco/trainerdeck) |
 | Jelly Tunes | Game Libraries | [sensei-b/jelly-tunes](https://github.com/sensei-b/jelly-tunes) |
 | DeckGrade | Customization | [Olajur/DeckGrade](https://github.com/Olajur/DeckGrade) |
-| DeckGlass | Game Libraries | [lumen-tools/DeckGlass](https://github.com/lumen-tools/DeckGlass) |
+| Decky Glass | Game Libraries | [lumen-tools/Decky-Glass](https://github.com/lumen-tools/Decky-Glass) |
 | RAT (Radical Advanced Tools) | Frame Generation | [berczeller/RAT](https://github.com/berczeller/RAT) |
 | CheatDeck 2 | Launch Options | [ilukezippo/CheatDeck2](https://github.com/ilukezippo/CheatDeck2) |
 | DeckyMus | Utilities | [Kowalski-coder/DeckyMus](https://github.com/Kowalski-coder/DeckyMus) |
@@ -1162,7 +1162,7 @@ python scripts/build_decky_store.py releases.json out/store
 | Continue | Game Libraries | [Alexsander720/continue](https://github.com/Alexsander720/continue) |
 | Custom Loader Shuffle | Customization | [mrkingjaydee/custom-loader-shuffle](https://github.com/mrkingjaydee/custom-loader-shuffle) |
 | Twinpad | Utilities | [Kanin-020/decky-twinpad](https://github.com/Kanin-020/decky-twinpad) |
-| DeckSurroundRooms | Utilities | [lumen-tools/Deck-Surround-Rooms](https://github.com/lumen-tools/Deck-Surround-Rooms) |
+| Decky Headphone Surround | Utilities | [lumen-tools/Decky-Headphone-Surround](https://github.com/lumen-tools/Decky-Headphone-Surround) |
 | DS5-Haptics | Controllers | [tangjiahui-cn/ds5-haptics](https://github.com/tangjiahui-cn/ds5-haptics) |
 | DualSense Doctor | Controllers | [MSPortnov/DualSenseDoctor](https://github.com/MSPortnov/DualSenseDoctor) |
 | DeckForge Input Studio | Controllers | [NaustudentX18/deckforge-input-studio](https://github.com/NaustudentX18/deckforge-input-studio) |
@@ -1310,6 +1310,18 @@ python scripts/build_decky_store.py releases.json out/store
 | Wake on LAN | Utilities | [mikikiv/decky-wol](https://github.com/mikikiv/decky-wol) |
 | DeckSweep | Performance | [Aidem12/DeckSweep](https://github.com/Aidem12/DeckSweep) |
 | Decky Battery Alert | Performance | [Aidem12/decky-battery-alert](https://github.com/Aidem12/decky-battery-alert) |
+| Deck Terminal | Controllers | [Sethndd/deck-terminal](https://github.com/Sethndd/deck-terminal) |
+| DeckyTube | Controllers | [vTorex/DeckyTube](https://github.com/vTorex/DeckyTube) |
+| Syncthing Tray | Utilities | [acheronfail/decky-syncthing](https://github.com/acheronfail/decky-syncthing) |
+| CoreSense | Performance | [Aidem12/CoreSense](https://github.com/Aidem12/CoreSense) |
+| Arctis Sound Manager | Performance | [loteran/Arctis-Sound-Manager](https://github.com/loteran/Arctis-Sound-Manager) |
+| FileTree | Controllers | [Aidem12/FileTree](https://github.com/Aidem12/FileTree) |
+| Exile Mind | Utilities | [Morewen7/ExileMind-Decky](https://github.com/Morewen7/ExileMind-Decky) |
+| Ally LEDSync | Customization | [pietruh00s/Deck-Ally-LEDSync](https://github.com/pietruh00s/Deck-Ally-LEDSync) |
+| Decky LS | Frame Generation | [lumen-tools/Decky-LS](https://github.com/lumen-tools/Decky-LS) |
+| Decky Time | Customization | [smurfxx/decky-time](https://github.com/smurfxx/decky-time) |
+| Decky-OpenRGB | Customization | [rdnamil/decky-openrgb](https://github.com/rdnamil/decky-openrgb) |
+| Ally X20 RGB | Controllers | [OniGhoul/ally-x20-rgb](https://github.com/OniGhoul/ally-x20-rgb) |
 
 ## Where the plugins come from
 
@@ -1421,6 +1433,10 @@ DeckyHub's **Settings** → **Repositories** → **Custom Registries** accepts `
 - [deckyhub-site](https://github.com/mazillka/deckyhub-site): the website, [deckyhub.com](https://deckyhub.com/)
 - [deckyhub-ext](https://github.com/mazillka/deckyhub-ext): the browser extension that shows this data on GitHub
 - [deckyhub](https://github.com/mazillka/deckyhub): all the DeckyHub repositories in one clone
+
+## Thanks
+
+DeckyHub is built for [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader). Thank you to the [Decky Loader team](https://github.com/SteamDeckHomebrew) and its contributors for the plugin loader and the libraries that plugins are built with.
 
 ## Disclaimer
 
