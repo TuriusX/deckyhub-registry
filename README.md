@@ -1325,6 +1325,8 @@ python scripts/build_decky_store.py releases.json out/store
 | DeckMod | Controllers | [kaeldotjar/deckmod](https://github.com/kaeldotjar/deckmod) |
 | Waves | Utilities | [Aidem12/Waves](https://github.com/Aidem12/Waves) |
 | Decktainium | Utilities | [Squeaks72/decktainium](https://github.com/Squeaks72/decktainium) |
+| LicznikGraczy | Utilities | [Mamateusz/LicznikGraczy](https://github.com/Mamateusz/LicznikGraczy) |
+| Deck Home | Game Libraries | [jltorre/deckyhome](https://github.com/jltorre/deckyhome) |
 
 ## Where the plugins come from
 
