@@ -10894,6 +10894,24 @@
       "category": "Utilities",
       "detect": { "type": "decky-plugin", "names": ["Decktainium"] },
       "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "licznikgraczy",
+      "name": "LicznikGraczy",
+      "description": "Wtyczka na Steam Decka, która pokazuje aktualną liczbę graczy w Twoich grach ze Steama.",
+      "repo": "Mamateusz/LicznikGraczy",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["LicznikGraczy"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "deckyhome",
+      "name": "Deck Home",
+      "description": "Plugin de Decky Loader: elige qué juegos aparecen en la home de Steam Deck / Steam Machine",
+      "repo": "jltorre/deckyhome",
+      "category": "Game Libraries",
+      "detect": { "type": "decky-plugin", "names": ["Deck Home"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
     }
   ]
 }
